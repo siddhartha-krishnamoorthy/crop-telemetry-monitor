@@ -8,7 +8,7 @@ A collaborative Python project designed to simulate multi-variable IoT sensor fe
 * **Clean Data Scaling:** Built using standard Python structures to handle data pipelines without relying on heavy external dependencies.
 
 ## Project Structure
-* `app.py`: Core logic containing file setup, sensor feed capture, flag assessment loops, and file write calls.
+* `sensoralert.py`: Core logic containing file setup, sensor feed capture, flag assessment loops, and file write calls.
 * `sensor_logs.csv`: Generated output data stream logging timestamps, metrics, and flags.
 
 ## Next Steps / Future Scope
@@ -18,5 +18,5 @@ We are currently planning to migrate the core data intake pipeline from randomiz
 1. Clone this repository.
 2. Run the monitoring script in your terminal:
    ```bash
-   python app.py
+   python snesoralert.py
    ```
